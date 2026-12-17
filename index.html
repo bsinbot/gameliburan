@@ -1,0 +1,1490 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>18 Hari Hebat! Worksheet Liburan Anak</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Fredoka"', '"Nunito"', 'Comic Sans MS', 'cursive', 'sans-serif'],
+            body: ['"Nunito"', 'Fredoka', 'sans-serif'],
+          },
+          colors: {
+            sunny: {
+              50: '#FFFDF0',
+              100: '#FFF7CC',
+              200: '#FFEC8A',
+              400: '#FFD12E',
+              500: '#F5B700',
+            },
+            skyplay: {
+              50: '#EFF9FF',
+              100: '#D9F0FF',
+              500: '#0EA5E9',
+              600: '#0284C7',
+            },
+            berry: {
+              100: '#FFE4F2',
+              500: '#EC4899',
+              600: '#DB2777',
+            },
+            mintplay: {
+              100: '#DCFCE7',
+              500: '#10B981',
+              600: '#059669',
+            }
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Tactile playful styling & animations for children */
+    body {
+      font-family: 'Nunito', 'Fredoka', sans-serif;
+      background-color: #FFFDF5;
+      background-image:
+        radial-gradient(circle at 12% 14%, rgba(255, 209, 46, 0.22) 0%, transparent 24%),
+        radial-gradient(circle at 88% 18%, rgba(56, 189, 248, 0.18) 0%, transparent 26%),
+        radial-gradient(circle at 18% 85%, rgba(244, 114, 182, 0.16) 0%, transparent 25%),
+        radial-gradient(circle at 84% 82%, rgba(52, 211, 153, 0.18) 0%, transparent 26%);
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Fredoka', 'Nunito', sans-serif;
+    }
+
+    .tactile-card {
+      border-radius: 1.75rem;
+      box-shadow: 0 8px 0 rgba(30, 41, 59, 0.08), 0 16px 32px rgba(15, 23, 42, 0.06);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .tactile-btn {
+      transition: transform 0.12s ease, box-shadow 0.12s ease, background-color 0.2s ease;
+    }
+
+    .tactile-btn:active {
+      transform: translateY(4px);
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-7px) rotate(3deg); }
+    }
+
+    @keyframes popIn {
+      0% { transform: scale(0.7); opacity: 0; }
+      70% { transform: scale(1.08); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    @keyframes wobble {
+      0%, 100% { transform: rotate(0deg); }
+      20% { transform: rotate(-6deg); }
+      40% { transform: rotate(6deg); }
+      60% { transform: rotate(-4deg); }
+      80% { transform: rotate(4deg); }
+    }
+
+    .animate-float {
+      animation: floatSlow 3.8s ease-in-out infinite;
+    }
+
+    .animate-pop {
+      animation: popIn 0.35s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+    }
+
+    .animate-wobble {
+      animation: wobble 0.45s ease-in-out;
+    }
+
+    /* Confetti particles */
+    .confetti-piece {
+      position: fixed;
+      top: -20px;
+      z-index: 9999;
+      pointer-events: none;
+      border-radius: 4px;
+      animation: confettiFall linear forwards;
+    }
+
+    @keyframes confettiFall {
+      0% {
+        transform: translateY(-20px) rotate(0deg);
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(105vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+
+    /* Custom scrollbar for parent drawer */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="text-slate-800 antialiased selection:bg-sunny-200 selection:text-slate-900">
+
+  <!-- Top Header & Child Profile Bar -->
+  <header class="w-full max-w-6xl mx-auto px-4 pt-5 pb-3">
+    <div class="tactile-card bg-white/95 backdrop-blur border-2 border-sunny-200 p-4 sm:p-5 flex flex-col lg:flex-row items-center justify-between gap-4">
+      <!-- Brand / Title -->
+      <div class="flex items-center gap-3.5 text-center lg:text-left">
+        <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-gradient-to-br from-sunny-400 to-amber-500 flex items-center justify-center text-3xl sm:text-4xl shadow-md border-2 border-amber-300 animate-float shrink-0">
+          🌟
+        </div>
+        <div>
+          <div class="inline-flex items-center gap-2 px-3 py-0.5 rounded-full bg-skyplay-100 text-skyplay-600 text-xs sm:text-sm font-bold mb-1">
+            <span>📅 17 Des – 3 Jan</span>
+            <span>•</span>
+            <span>18 Hari Seru</span>
+          </div>
+          <h1 class="font-display text-2xl sm:text-3xl font-bold text-slate-900 leading-tight">
+            18 Hari Hebat! <span class="text-skyplay-600">Worksheet Liburan Anak</span>
+          </h1>
+          <p class="text-xs sm:text-sm text-slate-600 font-semibold">
+            Belajar ceria sambil kumpulkan stiker bintang setiap hari!
+          </p>
+        </div>
+      </div>
+
+      <!-- Child Name + Audio Toggle + Parent Gate -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 w-full lg:w-auto">
+        <div class="flex items-center gap-2 bg-sunny-50 border-2 border-sunny-300 rounded-2xl px-3.5 py-2 flex-1 sm:flex-initial min-w-[180px]">
+          <span class="text-xl" aria-hidden="true">🧒</span>
+          <label for="child-name-input" class="sr-only">Nama Anak</label>
+          <input
+            id="child-name-input"
+            type="text"
+            maxlength="24"
+            placeholder="Tulis namamu..."
+            class="bg-transparent font-display font-semibold text-slate-800 placeholder:text-slate-400 focus:outline-none w-full text-sm sm:text-base"
+          />
+        </div>
+
+        <button
+          id="btn-audio-toggle"
+          type="button"
+          class="tactile-btn flex items-center gap-2 px-4 py-2.5 rounded-2xl font-display font-semibold text-sm bg-mintplay-100 hover:bg-mintplay-500 text-emerald-900 hover:text-white border-2 border-emerald-300 shadow-[0_4px_0_#a7f3d0]"
+          title="Aktifkan atau bisukan suara bacaan"
+        >
+          <span id="audio-icon" class="text-lg">🔊</span>
+          <span id="audio-label">Suara Aktif</span>
+        </button>
+
+        <button
+          id="btn-parent-open"
+          type="button"
+          class="tactile-btn flex items-center gap-2 px-4 py-2.5 rounded-2xl font-display font-semibold text-sm bg-purple-100 hover:bg-purple-600 text-purple-900 hover:text-white border-2 border-purple-300 shadow-[0_4px_0_#d8b4fe]"
+          title="Mode Orang Tua & Kunci Jawaban"
+        >
+          <span class="text-lg">👨‍👩‍👧</span>
+          <span>Orang Tua</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="w-full max-w-6xl mx-auto px-4 pb-12 space-y-6">
+
+    <!-- Filter & Randomizer Control Panel -->
+    <section aria-label="Pengaturan Pertanyaan" class="tactile-card bg-white border-2 border-skyplay-100 p-4 sm:p-6">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-end">
+        <!-- Topic Selector -->
+        <div class="md:col-span-4">
+          <label for="topic-select" class="block font-display font-semibold text-sm text-slate-700 mb-1.5">
+            🎯 Pilih Topik Belajar
+          </label>
+          <select
+            id="topic-select"
+            class="w-full rounded-2xl border-2 border-slate-200 focus:border-skyplay-500 bg-slate-50 px-4 py-3 font-display font-semibold text-slate-800 text-sm sm:text-base focus:outline-none cursor-pointer"
+          >
+            <option value="ALL">🌈 Semua Topik (Campur Seru)</option>
+            <option value="Bentuk">🔺 Bentuk (Lingkaran, Persegi, Segitiga...)</option>
+            <option value="Angka Hilang">🔢 Angka Hilang & Berhitung</option>
+            <option value="Soal Cerita">📖 Soal Cerita</option>
+            <option value="Huruf Awal">🔤 Huruf Awal & Lengkapi Kata</option>
+            <option value="Warna & Pola">🎨 Warna & Pola</option>
+            <option value="English Words">🌍 English Words</option>
+          </select>
+        </div>
+
+        <!-- Day Selector -->
+        <div class="md:col-span-4">
+          <label for="day-select" class="block font-display font-semibold text-sm text-slate-700 mb-1.5">
+            📅 Pilih Hari Worksheet (17 Des – 3 Jan)
+          </label>
+          <select
+            id="day-select"
+            class="w-full rounded-2xl border-2 border-slate-200 focus:border-skyplay-500 bg-slate-50 px-4 py-3 font-display font-semibold text-slate-800 text-sm sm:text-base focus:outline-none cursor-pointer"
+          >
+            <option value="ALL">🗓️ Semua Hari (Hari ke-1 s.d. 18)</option>
+          </select>
+        </div>
+
+        <!-- Randomize Button -->
+        <div class="md:col-span-4 flex gap-2.5">
+          <button
+            id="btn-random-question"
+            type="button"
+            class="tactile-btn flex-1 py-3 px-5 rounded-2xl bg-gradient-to-r from-berry-500 via-pink-500 to-amber-500 hover:brightness-105 text-white font-display font-bold text-base sm:text-lg shadow-[0_5px_0_#be185d] flex items-center justify-center gap-2 cursor-pointer"
+          >
+            <span class="text-xl">🎲</span>
+            <span>Mode Acak Seru!</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Quick Topic Pills for Touch Convenience -->
+      <div class="mt-4 pt-4 border-t border-slate-100 flex flex-wrap items-center gap-2">
+        <span class="text-xs font-bold uppercase tracking-wider text-slate-400 mr-1">Cepat Pilih:</span>
+        <button data-quick-topic="ALL" class="quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-skyplay-500 text-white shadow-sm cursor-pointer">Semua</button>
+        <button data-quick-topic="Bentuk" class="quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-slate-100 hover:bg-skyplay-100 text-slate-700 cursor-pointer">🔺 Bentuk</button>
+        <button data-quick-topic="Angka Hilang" class="quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-slate-100 hover:bg-skyplay-100 text-slate-700 cursor-pointer">🔢 Angka</button>
+        <button data-quick-topic="Soal Cerita" class="quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-slate-100 hover:bg-skyplay-100 text-slate-700 cursor-pointer">📖 Cerita</button>
+        <button data-quick-topic="Huruf Awal" class="quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-slate-100 hover:bg-skyplay-100 text-slate-700 cursor-pointer">🔤 Huruf</button>
+        <button data-quick-topic="Warna & Pola" class="quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-slate-100 hover:bg-skyplay-100 text-slate-700 cursor-pointer">🎨 Warna & Pola</button>
+        <button data-quick-topic="English Words" class="quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-slate-100 hover:bg-skyplay-100 text-slate-700 cursor-pointer">🌍 English</button>
+      </div>
+    </section>
+
+    <!-- Two-Column Workspace: Active Question Stage + Star Sticker Jar -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+      <!-- Active Question Stage (8 cols) -->
+      <section aria-label="Pertanyaan Aktif" class="lg:col-span-8 tactile-card bg-white border-2 border-sunny-200 p-5 sm:p-7">
+        <!-- Question Meta Header -->
+        <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b-2 border-dashed border-slate-200">
+          <div class="flex flex-wrap items-center gap-2">
+            <span id="q-day-badge" class="px-3.5 py-1 rounded-full bg-sunny-100 text-amber-900 font-display font-bold text-xs sm:text-sm border border-sunny-300">
+              Hari ke-1 • Kamis, 17 Des
+            </span>
+            <span id="q-topic-badge" class="px-3.5 py-1 rounded-full bg-skyplay-100 text-skyplay-600 font-display font-bold text-xs sm:text-sm">
+              Bentuk
+            </span>
+          </div>
+
+          <button
+            id="btn-read-aloud"
+            type="button"
+            class="tactile-btn inline-flex items-center gap-2 px-4 py-2 rounded-full bg-skyplay-50 hover:bg-skyplay-100 text-skyplay-600 font-display font-bold text-xs sm:text-sm border border-skyplay-200 cursor-pointer"
+          >
+            <span>🗣️</span>
+            <span>Bacakan Soal</span>
+          </button>
+        </div>
+
+        <!-- Question Body Container (Dynamically Rendered) -->
+        <div id="question-stage" class="min-h-[260px]">
+          <!-- Rendered by JS -->
+        </div>
+
+        <!-- Feedback Banner -->
+        <div id="feedback-box" class="hidden mt-5 p-4 sm:p-5 rounded-2xl border-2 animate-pop">
+          <div class="flex items-start gap-3.5">
+            <span id="feedback-emoji" class="text-3xl sm:text-4xl shrink-0">🎉</span>
+            <div class="flex-1">
+              <h4 id="feedback-title" class="font-display font-bold text-lg sm:text-xl">Hebat sekali!</h4>
+              <p id="feedback-desc" class="text-sm sm:text-base font-semibold mt-0.5"></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Action Footer Buttons -->
+        <div class="mt-6 pt-4 border-t border-slate-100 flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-3">
+          <div class="text-xs sm:text-sm text-slate-500 font-semibold flex items-center gap-2">
+            <span>💡</span>
+            <span id="greeting-encouragement">Ayo jawab pertanyaan ini untuk dapat bintang!</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <button
+              id="btn-check-answer"
+              type="button"
+              class="tactile-btn flex-1 sm:flex-initial px-6 py-3 rounded-2xl bg-mintplay-500 hover:bg-mintplay-600 text-white font-display font-bold text-base shadow-[0_5px_0_#047857] cursor-pointer"
+            >
+              ✅ Cek Jawaban
+            </button>
+            <button
+              id="btn-next-question"
+              type="button"
+              class="tactile-btn flex-1 sm:flex-initial px-6 py-3 rounded-2xl bg-skyplay-500 hover:bg-skyplay-600 text-white font-display font-bold text-base shadow-[0_5px_0_#0369a1] cursor-pointer"
+            >
+              Soal Berikutnya ➡️
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Star Sticker Jar & Daily Progress (4 cols) -->
+      <aside aria-label="Koleksi Stiker Bintang" class="lg:col-span-4 space-y-6">
+        <div class="tactile-card bg-gradient-to-b from-sunny-50 to-white border-2 border-sunny-300 p-5 sm:p-6">
+          <div class="flex items-center justify-between mb-3">
+            <h2 class="font-display font-bold text-xl text-slate-900 flex items-center gap-2">
+              <span>⭐</span>
+              <span>Tempel Stiker Bintang</span>
+            </h2>
+            <span id="star-count-badge" class="px-3 py-1 rounded-full bg-sunny-400 text-slate-900 font-display font-bold text-sm shadow-sm">
+              0 Bintang
+            </span>
+          </div>
+
+          <p class="text-xs sm:text-sm text-slate-600 font-semibold mb-4">
+            Setiap jawaban benar menambah stiker bintang ke toples ajaibmu!
+          </p>
+
+          <!-- Sticker Board Grid -->
+          <div id="sticker-board" class="grid grid-cols-5 gap-2.5 p-3.5 rounded-2xl bg-white border-2 border-dashed border-amber-300 min-h-[144px]">
+            <!-- Populated dynamically -->
+          </div>
+
+          <!-- Score & Streak Summary -->
+          <div class="mt-4 grid grid-cols-2 gap-3 text-center">
+            <div class="p-3 rounded-2xl bg-skyplay-50 border border-skyplay-100">
+              <div id="stat-answered" class="font-display font-bold text-2xl text-skyplay-600">0</div>
+              <div class="text-xs font-bold text-slate-600">Soal Dijawab</div>
+            </div>
+            <div class="p-3 rounded-2xl bg-berry-100/70 border border-pink-200">
+              <div id="stat-streak" class="font-display font-bold text-2xl text-berry-600">0 🔥</div>
+              <div class="text-xs font-bold text-slate-600">Runtutan Benar</div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-amber-100 flex items-center justify-between">
+            <span class="text-xs font-bold text-amber-800">Hari ke-1 s.d. 18 Hebat!</span>
+            <button
+              id="btn-reset-stars"
+              type="button"
+              class="text-xs font-bold text-slate-400 hover:text-rose-600 underline cursor-pointer"
+            >
+              Reset Stiker
+            </button>
+          </div>
+        </div>
+
+        <!-- Shape Reference Mini Card (Handy for kids) -->
+        <div class="tactile-card bg-white border-2 border-slate-100 p-5">
+          <h3 class="font-display font-bold text-base text-slate-800 mb-3 flex items-center gap-2">
+            <span>📐</span>
+            <span>Panduan Bentuk Singkat</span>
+          </h3>
+          <div class="space-y-2 text-xs font-semibold text-slate-600">
+            <div class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-full bg-rose-400 inline-block shrink-0"></span>
+              <span><strong>Lingkaran:</strong> Bulat tanpa sudut.</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="w-5 h-5 rounded-sm bg-sky-400 inline-block shrink-0"></span>
+              <span><strong>Persegi:</strong> 4 sisi sama panjang.</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="w-7 h-4 rounded-sm bg-emerald-400 inline-block shrink-0"></span>
+              <span><strong>Persegi Panjang:</strong> 2 pasang sisi sama panjang.</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="text-amber-500 text-base leading-none shrink-0">▲</span>
+              <span><strong>Segitiga:</strong> 3 sisi &amp; 3 sudut.</span>
+            </div>
+            <div class="flex items-center gap-2.5">
+              <span class="w-6 h-4 rounded-full bg-purple-400 inline-block shrink-0"></span>
+              <span><strong>Oval:</strong> Bulat lonjong seperti telur.</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Inline Status Message Toast (No alert()) -->
+  <div id="toast-banner" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden px-5 py-3 rounded-2xl bg-slate-900 text-white font-display font-semibold text-sm shadow-xl border border-slate-700">
+    <span id="toast-text"></span>
+  </div>
+
+  <!-- Parent Mode / Answer Key Modal -->
+  <div id="parent-modal" class="fixed inset-0 z-50 hidden bg-slate-900/60 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-4xl w-full max-h-[88vh] flex flex-col overflow-hidden shadow-2xl border-4 border-purple-200 animate-pop">
+      <!-- Modal Header -->
+      <div class="px-6 py-4 bg-purple-50 border-b border-purple-100 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">👨‍👩‍👧</span>
+          <div>
+            <h3 class="font-display font-bold text-lg sm:text-xl text-purple-950">Mode Orang Tua &amp; Kunci Jawaban</h3>
+            <p class="text-xs text-purple-700 font-semibold">Worksheet Liburan Anak (17 Des – 3 Jan • Hari ke-1 s.d. 18)</p>
+          </div>
+        </div>
+        <button
+          id="btn-parent-close"
+          type="button"
+          class="w-10 h-10 rounded-full bg-white hover:bg-rose-100 text-slate-600 hover:text-rose-600 font-bold text-lg flex items-center justify-center border border-slate-200 cursor-pointer"
+          aria-label="Tutup"
+        >
+          ✕
+        </button>
+      </div>
+
+      <!-- Math Gate Step -->
+      <div id="parent-gate" class="p-6 sm:p-10 text-center space-y-5">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-purple-100 text-purple-600 flex items-center justify-center text-3xl">
+          🔐
+        </div>
+        <div>
+          <h4 class="font-display font-bold text-xl text-slate-800">Verifikasi Orang Tua</h4>
+          <p class="text-sm text-slate-600 mt-1">Jawab pertanyaan matematika berikut untuk membuka kunci jawaban:</p>
+        </div>
+        <div class="inline-block px-6 py-3 rounded-2xl bg-sunny-100 border-2 border-sunny-300 font-display font-bold text-2xl text-slate-900">
+          7 + 5 = ?
+        </div>
+        <div class="flex items-center justify-center gap-3 max-w-xs mx-auto">
+          <input
+            id="parent-gate-input"
+            type="number"
+            placeholder="Jawaban"
+            class="w-28 text-center rounded-2xl border-2 border-slate-300 focus:border-purple-500 px-3 py-2.5 font-display font-bold text-lg focus:outline-none"
+          />
+          <button
+            id="btn-parent-unlock"
+            type="button"
+            class="tactile-btn px-5 py-2.5 rounded-2xl bg-purple-600 hover:bg-purple-700 text-white font-display font-bold shadow-[0_4px_0_#581c87] cursor-pointer"
+          >
+            Buka Kunci
+          </button>
+        </div>
+        <p id="parent-gate-error" class="text-sm font-bold text-rose-600 hidden">Jawaban belum tepat, silakan coba lagi.</p>
+      </div>
+
+      <!-- Unlocked Answer Key Content -->
+      <div id="parent-content" class="hidden p-6 overflow-y-auto space-y-4">
+        <div class="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900 font-semibold">
+          💡 <strong>Catatan Orang Tua:</strong> Kunci jawaban ini merangkum seluruh 18 hari worksheet (17 Des – 3 Jan). Gunakan untuk mendampingi anak saat mengerjakan soal cerita, urutan angka, huruf awal, warna &amp; pola, maupun kosakata bahasa Inggris.
+        </div>
+
+        <div id="answer-key-list" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * =========================================================================
+     * 18 HARI HEBAT! WORKSHEET LIBURAN ANAK - APPLICATION LOGIC
+     * =========================================================================
+     * Self-contained interactive learning generator based on the 18-day PDF
+     * ("Worksheet Liburan Anak 17 Des - 3 Jan").
+     */
+
+    // 1. METADATA FOR ALL 18 DAYS (17 Des - 3 Jan)
+    const DAYS_META = [
+      { day: 1, date: "Kamis, 17 Des", topic: "Bentuk", themeTitle: "Bentuk: Apakah Benda Ini?" },
+      { day: 2, date: "Jumat, 18 Des", topic: "Angka Hilang", themeTitle: "Angka Hilang: Lengkapi Angkanya!" },
+      { day: 3, date: "Sabtu, 19 Des", topic: "Soal Cerita", themeTitle: "Soal Cerita: Ayo Berhitung!" },
+      { day: 4, date: "Minggu, 20 Des", topic: "Huruf Awal", themeTitle: "Huruf Awal: Benda Apa Ini?" },
+      { day: 5, date: "Senin, 21 Des", topic: "Warna & Pola", themeTitle: "Warna & Pola: Ayo Mewarnai!" },
+      { day: 6, date: "Selasa, 22 Des", topic: "English Words", themeTitle: "English Words: Kenalan Kata Baru!" },
+      { day: 7, date: "Rabu, 23 Des", topic: "Bentuk", themeTitle: "Bentuk: Apakah Benda Ini?" },
+      { day: 8, date: "Kamis, 24 Des", topic: "Angka Hilang", themeTitle: "Angka Hilang: Lengkapi Angkanya!" },
+      { day: 9, date: "Jumat, 25 Des", topic: "Soal Cerita", themeTitle: "Soal Cerita: Ayo Berhitung!" },
+      { day: 10, date: "Sabtu, 26 Des", topic: "Huruf Awal", themeTitle: "Huruf Awal: Benda Apa Ini?" },
+      { day: 11, date: "Minggu, 27 Des", topic: "Warna & Pola", themeTitle: "Warna & Pola: Ayo Mewarnai!" },
+      { day: 12, date: "Senin, 28 Des", topic: "English Words", themeTitle: "English Words: Kenalan Kata Baru!" },
+      { day: 13, date: "Selasa, 29 Des", topic: "Bentuk", themeTitle: "Bentuk: Apakah Benda Ini?" },
+      { day: 14, date: "Rabu, 30 Des", topic: "Angka Hilang", themeTitle: "Angka Hilang: Lengkapi Angkanya!" },
+      { day: 15, date: "Kamis, 31 Des", topic: "Soal Cerita", themeTitle: "Soal Cerita: Ayo Berhitung!" },
+      { day: 16, date: "Jumat, 1 Jan", topic: "Huruf Awal", themeTitle: "Huruf Awal: Benda Apa Ini?" },
+      { day: 17, date: "Sabtu, 2 Jan", topic: "Warna & Pola", themeTitle: "Warna & Pola: Ayo Mewarnai!" },
+      { day: 18, date: "Minggu, 3 Jan", topic: "English Words", themeTitle: "English Words: Kenalan Kata Baru!" }
+    ];
+
+    // 2. ANSWER KEY DATA FOR PARENTS (DAYS 1 - 18)
+    const ANSWER_KEYS = [
+      { day: 1, date: "Kamis, 17 Des", topic: "Bentuk", summary: "1.c (Persegi panjang), 2.a (Lingkaran), 3.c (Persegi panjang), 4.e (Oval), 5.b (Persegi), 6.a (Lingkaran), 7.d (Segitiga), 8.e (Oval), 9.d (Segitiga), 10.b (Persegi)." },
+      { day: 2, date: "Jumat, 18 Des", topic: "Angka Hilang", summary: "Barisan: 1,2,6 | 3,4,7 | 2,5,7 | 3,5,8 | 5,6,8. Sebelum/Sesudah: 4/6, 4/6, 2/4, 5/7, 7/9, 6/8. Hitung benda: 5, 9, 6, 3." },
+      { day: 3, date: "Sabtu, 19 Des", topic: "Soal Cerita", summary: "1) 1 + 4 = 5 ikan. 2) 5 - 2 = 3 bintang. 3) 4 + 1 = 5 apel. 4) 3 - 1 = 2 bintang. 5) 1 + 1 = 2 bintang." },
+      { day: 4, date: "Minggu, 20 Des", topic: "Huruf Awal", summary: "Bagian A: 1.A, 2.B, 3.I, 4.R, 5.M, 6.B, 7.M, 8.P. Lengkapi kata: Bintang (B), Hati (H), Telur (T), Jam (J), Koin (K), Jendela (J)." },
+      { day: 5, date: "Senin, 21 Des", topic: "Warna & Pola", summary: "Latihan mewarnai sesuai label warna, melanjutkan pola urutan gambar/simbol, dan mewarnai benda sejumlah angka (3, 5, 8)." },
+      { day: 6, date: "Selasa, 22 Des", topic: "English Words", summary: "Cocokkan gambar: apple, ball, fish, house, sun. Kata telusur & tulis: flower, car, tree, star, heart." },
+      { day: 7, date: "Rabu, 23 Des", topic: "Bentuk", summary: "1.d (Segitiga), 2.d (Segitiga), 3.b (Persegi), 4.a (Lingkaran), 5.c (Persegi panjang), 6.a (Lingkaran), 7.e (Oval), 8.c (Persegi panjang), 9.b (Persegi), 10.e (Oval)." },
+      { day: 8, date: "Kamis, 24 Des", topic: "Angka Hilang", summary: "Barisan: 2,3,6 | 7,9,13 | 8,10,13 | 12,14,15 | 11,14,17. Sebelum/Sesudah: 16/18, 2/4, 18/20, 8/10, 7/9, 7/9. Hitung benda: 5, 10, 6, 4." },
+      { day: 9, date: "Jumat, 25 Des", topic: "Soal Cerita", summary: "1) 8 + 2 = 10 mobil. 2) 6 - 1 = 5 mobil. 3) 3 + 1 = 4 bintang. 4) 6 - 1 = 5 bintang. 5) 9 + 1 = 10 ikan." },
+      { day: 10, date: "Sabtu, 26 Des", topic: "Huruf Awal", summary: "Bagian A: 1.P, 2.B, 3.H, 4.T, 5.J, 6.K, 7.J, 8.K. Lengkapi kata: Pintu (P), Buku (B), Amplop (A), Pizza (P), Topi (T), Cermin (C)." },
+      { day: 11, date: "Minggu, 27 Des", topic: "Warna & Pola", summary: "Latihan mewarnai sesuai label, melanjutkan pola (kotak/bintang), dan mewarnai benda sejumlah angka (5, 7, 5)." },
+      { day: 12, date: "Senin, 28 Des", topic: "English Words", summary: "Cocokkan gambar: tree, star, heart, egg, clock. Kata telusur & tulis: coin, window, gift, door, book." },
+      { day: 13, date: "Selasa, 29 Des", topic: "Bentuk", summary: "1.a (Lingkaran), 2.d (Segitiga), 3.b (Persegi), 4.a (Lingkaran), 5.d (Segitiga), 6.e (Oval), 7.c (Persegi panjang), 8.e (Oval), 9.c (Persegi panjang), 10.b (Persegi)." },
+      { day: 14, date: "Rabu, 30 Des", topic: "Angka Hilang", summary: "Barisan: 4,6,7 | 15,17,19 | 13,16,19 | 15,17,19 | 10,12,14. Sebelum/Sesudah: 20/22, 25/27, 28/30, 21/23, 17/19, 7/9. Hitung benda: 4, 8, 9, 12." },
+      { day: 15, date: "Kamis, 31 Des", topic: "Soal Cerita", summary: "1) 4 + 1 = 5 bunga. 2) 5 - 4 = 1 bunga. 3) 2 + 9 = 11 mobil. 4) 5 - 2 = 3 mobil. 5) 9 + 1 = 10 mobil." },
+      { day: 16, date: "Jumat, 1 Jan", topic: "Huruf Awal", summary: "Bagian A: 1.K, 2.P, 3.B, 4.A, 5.P, 6.T, 7.C, 8.B. Lengkapi kata: Apel (A), Bola (B), Ikan (I), Rumah (R), Matahari (M), Bunga (B)." },
+      { day: 17, date: "Sabtu, 2 Jan", topic: "Warna & Pola", summary: "Latihan mewarnai sesuai label, melanjutkan pola bintang, dan mewarnai benda sejumlah angka (4, 3, 7)." },
+      { day: 18, date: "Minggu, 3 Jan", topic: "English Words", summary: "Cocokkan gambar: gift, door, book, envelope, pizza. Kata telusur & tulis: hat, mirror, balloon, apple, ball." }
+    ];
+
+    // 3. QUESTION BANK BUILDER (Covers all 6 topics & all 18 days + randomized generator)
+    const SHAPES_INFO = {
+      Lingkaran: {
+        label: "Lingkaran",
+        desc: "Bentuk bulat tanpa sudut.",
+        svg: `<svg viewBox="0 0 120 120" class="w-28 h-28 mx-auto"><circle cx="60" cy="60" r="44" fill="#FB7185" stroke="#E11D48" stroke-width="5"/></svg>`
+      },
+      Persegi: {
+        label: "Persegi",
+        desc: "Bentuk segiempat, semua sisinya sama panjang.",
+        svg: `<svg viewBox="0 0 120 120" class="w-28 h-28 mx-auto"><rect x="22" y="22" width="76" height="76" rx="8" fill="#38BDF8" stroke="#0284C7" stroke-width="5"/></svg>`
+      },
+      "Persegi panjang": {
+        label: "Persegi panjang",
+        desc: "Bentuk segiempat, dua pasang sisinya sama panjang.",
+        svg: `<svg viewBox="0 0 140 110" class="w-32 h-24 mx-auto"><rect x="14" y="22" width="112" height="66" rx="8" fill="#34D399" stroke="#059669" stroke-width="5"/></svg>`
+      },
+      Segitiga: {
+        label: "Segitiga",
+        desc: "Bentuk memiliki tiga sisi dan tiga sudut.",
+        svg: `<svg viewBox="0 0 120 120" class="w-28 h-28 mx-auto"><polygon points="60,18 106,98 14,98" rx="6" fill="#FBBF24" stroke="#D97706" stroke-width="5" stroke-linejoin="round"/></svg>`
+      },
+      Oval: {
+        label: "Oval",
+        desc: "Bentuk bulat lonjong seperti telur.",
+        svg: `<svg viewBox="0 0 140 110" class="w-32 h-24 mx-auto"><ellipse cx="70" cy="55" rx="52" ry="34" fill="#C084FC" stroke="#9333EA" stroke-width="5"/></svg>`
+      }
+    };
+
+    // Exact answer mapping from PDF Days 1, 7, 13 for Bentuk
+    const DAY1_SHAPES = ["Persegi panjang", "Lingkaran", "Persegi panjang", "Oval", "Persegi", "Lingkaran", "Segitiga", "Oval", "Segitiga", "Persegi"];
+    const DAY7_SHAPES = ["Segitiga", "Segitiga", "Persegi", "Lingkaran", "Persegi panjang", "Lingkaran", "Oval", "Persegi panjang", "Persegi", "Oval"];
+    const DAY13_SHAPES = ["Lingkaran", "Segitiga", "Persegi", "Lingkaran", "Segitiga", "Oval", "Persegi panjang", "Oval", "Persegi panjang", "Persegi"];
+
+    // Story problems from PDF Days 3, 9, 15
+    const STORY_BANK = [
+      // Day 3
+      { day: 3, emoji: "🐟", text: "Rafi punya 1 ikan. Rafi mendapat 4 ikan lagi. Berapa ikan Rafi sekarang?", answer: 5, explain: "1 + 4 = 5 ikan." },
+      { day: 3, emoji: "⭐", text: "Rafi punya 5 bintang. 2 bintang diberikan kepada adik. Berapa bintang Rafi sekarang?", answer: 3, explain: "5 - 2 = 3 bintang." },
+      { day: 3, emoji: "🍎", text: "Ayu punya 4 apel. Ayu mendapat 1 apel lagi. Berapa apel Ayu sekarang?", answer: 5, explain: "4 + 1 = 5 apel." },
+      { day: 3, emoji: "⭐", text: "Rafi punya 3 bintang. 1 bintang diberikan kepada adik. Berapa bintang Rafi sekarang?", answer: 2, explain: "3 - 1 = 2 bintang." },
+      { day: 3, emoji: "⭐", text: "Budi punya 1 bintang. Budi mendapat 1 bintang lagi. Berapa bintang Budi sekarang?", answer: 2, explain: "1 + 1 = 2 bintang." },
+      // Day 9
+      { day: 9, emoji: "🚗", text: "Nia punya 8 mobil. Nia mendapat 2 mobil lagi. Berapa mobil Nia sekarang?", answer: 10, explain: "8 + 2 = 10 mobil." },
+      { day: 9, emoji: "🚗", text: "Doni punya 6 mobil. 1 mobil diberikan kepada adik. Berapa mobil Doni sekarang?", answer: 5, explain: "6 - 1 = 5 mobil." },
+      { day: 9, emoji: "⭐", text: "Doni punya 3 bintang. Doni mendapat 1 bintang lagi. Berapa bintang Doni sekarang?", answer: 4, explain: "3 + 1 = 4 bintang." },
+      { day: 9, emoji: "⭐", text: "Fajar punya 6 bintang. 1 bintang diberikan kepada adik. Berapa bintang Fajar sekarang?", answer: 5, explain: "6 - 1 = 5 bintang." },
+      { day: 9, emoji: "🐟", text: "Ayu punya 9 ikan. Ayu mendapat 1 ikan lagi. Berapa ikan Ayu sekarang?", answer: 10, explain: "9 + 1 = 10 ikan." },
+      // Day 15
+      { day: 15, emoji: "🌸", text: "Nia punya 4 bunga. Nia mendapat 1 bunga lagi. Berapa bunga Nia sekarang?", answer: 5, explain: "4 + 1 = 5 bunga." },
+      { day: 15, emoji: "🌸", text: "Nia punya 5 bunga. 4 bunga diberikan kepada adik. Berapa bunga Nia sekarang?", answer: 1, explain: "5 - 4 = 1 bunga." },
+      { day: 15, emoji: "🚗", text: "Rafi punya 2 mobil. Rafi mendapat 9 mobil lagi. Berapa mobil Rafi sekarang?", answer: 11, explain: "2 + 9 = 11 mobil." },
+      { day: 15, emoji: "🚗", text: "Dina punya 5 mobil. 2 mobil diberikan kepada adik. Berapa mobil Dina sekarang?", answer: 3, explain: "5 - 2 = 3 mobil." },
+      { day: 15, emoji: "🚗", text: "Dina punya 9 mobil. Dina mendapat 1 mobil lagi. Berapa mobil Dina sekarang?", answer: 10, explain: "9 + 1 = 10 mobil." }
+    ];
+
+    // Huruf Awal & Lengkapi Kata bank (Days 4, 10, 16)
+    const LETTER_BANK = [
+      { day: 4, emoji: "⭐", word: "BINTANG", display: "_INTANG", letter: "B", choices: ["B", "T", "K", "M"] },
+      { day: 4, emoji: "💖", word: "HATI", display: "_ATI", letter: "H", choices: ["H", "B", "R", "T"] },
+      { day: 4, emoji: "🥚", word: "TELUR", display: "_ELUR", letter: "T", choices: ["T", "O", "K", "E"] },
+      { day: 4, emoji: "⏰", word: "JAM", display: "_AM", letter: "J", choices: ["J", "K", "M", "P"] },
+      { day: 4, emoji: "🪙", word: "KOIN", display: "_OIN", letter: "K", choices: ["K", "C", "B", "R"] },
+      { day: 4, emoji: "🪟", word: "JENDELA", display: "_ENDELA", letter: "J", choices: ["J", "D", "H", "T"] },
+      { day: 10, emoji: "🚪", word: "PINTU", display: "_INTU", letter: "P", choices: ["P", "D", "R", "B"] },
+      { day: 10, emoji: "📚", word: "BUKU", display: "_UKU", letter: "B", choices: ["B", "N", "U", "K"] },
+      { day: 10, emoji: "✉️", word: "AMPLOP", display: "_MPLOP", letter: "A", choices: ["A", "E", "O", "I"] },
+      { day: 10, emoji: "🍕", word: "PIZZA", display: "_IZZA", letter: "P", choices: ["P", "F", "T", "J"] },
+      { day: 10, emoji: "🎩", word: "TOPI", display: "_OPI", letter: "T", choices: ["T", "D", "K", "C"] },
+      { day: 10, emoji: "🪞", word: "CERMIN", display: "_ERMIN", letter: "C", choices: ["C", "K", "S", "R"] },
+      { day: 16, emoji: "🍎", word: "APEL", display: "_PEL", letter: "A", choices: ["A", "K", "R", "D"] },
+      { day: 16, emoji: "⚽", word: "BOLA", display: "_OLA", letter: "B", choices: ["B", "P", "M", "J"] },
+      { day: 16, emoji: "🐟", word: "IKAN", display: "_KAN", letter: "I", choices: ["I", "B", "N", "R"] },
+      { day: 16, emoji: "🏠", word: "RUMAH", display: "_UMAH", letter: "R", choices: ["R", "P", "F", "T"] },
+      { day: 16, emoji: "☀️", word: "MATAHARI", display: "_ATAHARI", letter: "M", choices: ["M", "C", "F", "B"] },
+      { day: 16, emoji: "🌸", word: "BUNGA", display: "_UNGA", letter: "B", choices: ["B", "P", "J", "K"] }
+    ];
+
+    // English Words bank (Days 6, 12, 18)
+    const ENGLISH_BANK = [
+      { day: 6, emoji: "🍎", word: "apple", idMeaning: "Apel", choices: ["apple", "ball", "fish", "sun"] },
+      { day: 6, emoji: "⚽", word: "ball", idMeaning: "Bola", choices: ["ball", "house", "tree", "star"] },
+      { day: 6, emoji: "🐟", word: "fish", idMeaning: "Ikan", choices: ["fish", "apple", "car", "heart"] },
+      { day: 6, emoji: "🏠", word: "house", idMeaning: "Rumah", choices: ["house", "sun", "flower", "ball"] },
+      { day: 6, emoji: "☀️", word: "sun", idMeaning: "Matahari", choices: ["sun", "fish", "tree", "car"] },
+      { day: 6, emoji: "🌸", word: "flower", idMeaning: "Bunga", choices: ["flower", "star", "heart", "apple"] },
+      { day: 12, emoji: "🌳", word: "tree", idMeaning: "Pohon", choices: ["tree", "star", "egg", "clock"] },
+      { day: 12, emoji: "⭐", word: "star", idMeaning: "Bintang", choices: ["star", "heart", "coin", "door"] },
+      { day: 12, emoji: "💖", word: "heart", idMeaning: "Hati", choices: ["heart", "egg", "clock", "book"] },
+      { day: 12, emoji: "🥚", word: "egg", idMeaning: "Telur", choices: ["egg", "coin", "window", "gift"] },
+      { day: 12, emoji: "⏰", word: "clock", idMeaning: "Jam", choices: ["clock", "tree", "star", "book"] },
+      { day: 18, emoji: "🎁", word: "gift", idMeaning: "Hadiah", choices: ["gift", "door", "book", "pizza"] },
+      { day: 18, emoji: "🚪", word: "door", idMeaning: "Pintu", choices: ["door", "envelope", "hat", "mirror"] },
+      { day: 18, emoji: "📚", word: "book", idMeaning: "Buku", choices: ["book", "pizza", "balloon", "apple"] },
+      { day: 18, emoji: "✉️", word: "envelope", idMeaning: "Amplop", choices: ["envelope", "gift", "door", "ball"] },
+      { day: 18, emoji: "🍕", word: "pizza", idMeaning: "Pizza", choices: ["pizza", "hat", "mirror", "balloon"] }
+    ];
+
+    // Warna & Pola bank (Days 5, 11, 17)
+    const COLOR_PATTERN_BANK = [
+      {
+        day: 5,
+        subType: "color-match",
+        title: "Warnai Sesuai Warna!",
+        prompt: "Pilih kotak warna yang sesuai dengan perintah: WARNAI MERAH",
+        targetLabel: "MERAH",
+        speechText: "Pilih warna merah!",
+        options: [
+          { label: "Merah", hex: "#EF4444", isCorrect: true },
+          { label: "Biru", hex: "#3B82F6", isCorrect: false },
+          { label: "Kuning", hex: "#FACC15", isCorrect: false },
+          { label: "Hijau", hex: "#22C55E", isCorrect: false }
+        ]
+      },
+      {
+        day: 5,
+        subType: "pattern",
+        title: "Lanjutkan Polanya!",
+        prompt: "Lihat pola bintang dan hati di bawah ini. Gambar apakah berikutnya?",
+        sequence: ["⭐", "💖", "⭐", "💖", "⭐"],
+        choices: ["💖", "⭐", "🌸", "🎈"],
+        answer: "💖",
+        speechText: "Bintang, hati, bintang, hati, bintang. Gambar berikutnya apa?"
+      },
+      {
+        day: 11,
+        subType: "pattern",
+        title: "Lanjutkan Pola Bentuk!",
+        prompt: "Lanjutkan pola berikut: Kotak Biru, Kotak Biru, Bintang Kuning, Kotak Biru, Kotak Biru...",
+        sequence: ["🟦", "🟦", "🌟", "🟦", "🟦"],
+        choices: ["🌟", "🟦", "💖", "🟢"],
+        answer: "🌟",
+        speechText: "Lanjutkan pola gambarnya! Apa setelah dua kotak biru?"
+      },
+      {
+        day: 11,
+        subType: "count-color",
+        title: "Hitung Benda Sesuai Angka!",
+        prompt: "Ada berapa bintang yang dilingkari/ditunjukkan? Pilih angka yang tepat untuk mewarnai 7 bintang!",
+        visualEmojis: ["⭐", "⭐", "⭐", "⭐", "⭐", "⭐", "⭐"],
+        choices: ["5", "6", "7", "8"],
+        answer: "7",
+        speechText: "Hitung jumlah bintangnya dan pilih angka yang tepat!"
+      },
+      {
+        day: 17,
+        subType: "color-match",
+        title: "Warnai Sesuai Warna!",
+        prompt: "Pilih kotak warna yang sesuai dengan perintah: WARNAI UNGU",
+        targetLabel: "UNGU",
+        speechText: "Pilih warna ungu!",
+        options: [
+          { label: "Ungu", hex: "#A855F7", isCorrect: true },
+          { label: "Oranye", hex: "#F97316", isCorrect: false },
+          { label: "Cokelat", hex: "#92400E", isCorrect: false },
+          { label: "Merah Muda", hex: "#F472B6", isCorrect: false }
+        ]
+      },
+      {
+        day: 17,
+        subType: "pattern",
+        title: "Lanjutkan Pola Ceria!",
+        prompt: "Lanjutkan urutan gambar berikut ini!",
+        sequence: ["🌸", "☀️", "🌸", "☀️", "🌸"],
+        choices: ["☀️", "🌸", "🐟", "⭐"],
+        answer: "☀️",
+        speechText: "Bunga, matahari, bunga, matahari, bunga. Selanjutnya apa?"
+      }
+    ];
+
+    // 4. APPLICATION STATE & STORAGE
+    const STORAGE_KEY = "liburan_anak_18_hari_state_v1";
+
+    let state = {
+      childName: "",
+      stars: 0,
+      answeredCount: 0,
+      streak: 0,
+      audioEnabled: true,
+      selectedTopic: "ALL",
+      selectedDay: "ALL",
+      currentQuestion: null,
+      userSelection: null,
+      checked: false
+    };
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          state = { ...state, ...parsed, currentQuestion: null, userSelection: null, checked: false };
+        }
+      } catch (err) {
+        console.warn("Gagal memuat penyimpanan lokal:", err);
+      }
+    }
+
+    function saveState() {
+      try {
+        const toSave = {
+          childName: state.childName,
+          stars: state.stars,
+          answeredCount: state.answeredCount,
+          streak: state.streak,
+          audioEnabled: state.audioEnabled
+        };
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(toSave));
+      } catch (err) {
+        console.warn("Gagal menyimpan ke penyimpanan lokal:", err);
+      }
+    }
+
+    // 5. AUDIO READ-ALOUD (Web Speech API with graceful fallback)
+    function speakText(text, lang = "id-ID") {
+      if (!state.audioEnabled) return;
+      if (!("speechSynthesis" in window)) {
+        showToast("Browser tidak mendukung suara otomatis, tapi soal tetap tampil jelas!");
+        return;
+      }
+      try {
+        window.speechSynthesis.cancel();
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = lang;
+        utterance.rate = 0.95;
+        utterance.pitch = 1.1;
+        window.speechSynthesis.speak(utterance);
+      } catch (err) {
+        console.warn("Speech synthesis error:", err);
+      }
+    }
+
+    // 6. RANDOM QUESTION GENERATOR
+    function pickRandom(arr) {
+      return arr[Math.floor(Math.random() * arr.length)];
+    }
+
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function generateBentukQuestion(dayNum) {
+      let shapeName = pickRandom(Object.keys(SHAPES_INFO));
+      let resolvedDay = dayNum;
+
+      if (dayNum === 1 || dayNum === 7 || dayNum === 13) {
+        const map = dayNum === 1 ? DAY1_SHAPES : dayNum === 7 ? DAY7_SHAPES : DAY13_SHAPES;
+        const idx = Math.floor(Math.random() * map.length);
+        shapeName = map[idx];
+      } else {
+        const bentukDays = [1, 7, 13];
+        resolvedDay = pickRandom(bentukDays);
+      }
+
+      const info = SHAPES_INFO[shapeName];
+      const allShapes = Object.keys(SHAPES_INFO);
+      const options = shuffleArray(allShapes);
+
+      return {
+        day: resolvedDay,
+        topic: "Bentuk",
+        type: "choice",
+        prompt: "Bentuk apakah benda ini? Pilih jawaban yang tepat!",
+        speechText: `Bentuk apakah benda ini? ${info.desc}`,
+        speechLang: "id-ID",
+        visualHtml: `
+          <div class="bg-skyplay-50 border-2 border-skyplay-100 rounded-3xl p-5 text-center">
+            ${info.svg}
+            <p class="mt-3 text-xs sm:text-sm font-bold text-slate-500">Petunjuk: ${info.desc}</p>
+          </div>
+        `,
+        options,
+        answer: shapeName,
+        explanation: `Jawabannya adalah <strong>${shapeName}</strong> (${info.desc}).`
+      };
+    }
+
+    function generateAngkaQuestion(dayNum) {
+      const angkaDays = [2, 8, 14];
+      const resolvedDay = angkaDays.includes(dayNum) ? dayNum : pickRandom(angkaDays);
+      const subMode = pickRandom(["sequence", "before-after", "count"]);
+
+      if (subMode === "sequence") {
+        const maxStart = resolvedDay === 2 ? 6 : 16;
+        const start = Math.floor(Math.random() * maxStart) + 1;
+        const seq = [start, start + 1, start + 2, start + 3];
+        const missingIdx = pickRandom([1, 2]);
+        const ans = seq[missingIdx];
+        const distractorSet = new Set([ans, ans + 1, Math.max(1, ans - 1), ans + 2]);
+        const choices = shuffleArray([...distractorSet]).slice(0, 4).map(String);
+
+        return {
+          day: resolvedDay,
+          topic: "Angka Hilang",
+          type: "choice",
+          prompt: "Lengkapi barisan angkanya! Angka berapakah yang hilang di kotak bertanda tanya?",
+          speechText: `Lengkapi barisan angkanya! Angka berapakah yang hilang?`,
+          speechLang: "id-ID",
+          visualHtml: `
+            <div class="flex flex-wrap items-center justify-center gap-2.5 sm:gap-3 py-4">
+              ${seq.map((num, i) => i === missingIdx
+                ? `<div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-sunny-100 border-3 border-dashed border-amber-500 flex items-center justify-center font-display font-bold text-2xl sm:text-3xl text-amber-600">?</div>`
+                : `<div class="w-16 h-16 sm:w-20 sm:h-20 rounded-2xl bg-skyplay-100 border-2 border-skyplay-300 flex items-center justify-center font-display font-bold text-2xl sm:text-3xl text-slate-800">${num}</div>`
+              ).join("")}
+            </div>
+          `,
+          options: choices,
+          answer: String(ans),
+          explanation: `Urutan angkanya adalah ${seq.join(", ")}, jadi angka yang hilang adalah <strong>${ans}</strong>.`
+        };
+      }
+
+      if (subMode === "before-after") {
+        const base = resolvedDay === 2
+          ? Math.floor(Math.random() * 7) + 2
+          : Math.floor(Math.random() * 18) + 3;
+        const askBefore = Math.random() < 0.5;
+        const ans = askBefore ? base - 1 : base + 1;
+        const choices = shuffleArray([...new Set([ans, base, ans + 2, Math.max(1, ans - 1)])]).slice(0, 4).map(String);
+
+        return {
+          day: resolvedDay,
+          topic: "Angka Hilang",
+          type: "choice",
+          prompt: askBefore
+            ? `Angka berapakah yang berada tepat SEBELUM angka ${base}?`
+            : `Angka berapakah yang berada tepat SESUDAH angka ${base}?`,
+          speechText: askBefore
+            ? `Angka berapakah yang berada sebelum angka ${base}?`
+            : `Angka berapakah yang berada sesudah angka ${base}?`,
+          speechLang: "id-ID",
+          visualHtml: `
+            <div class="flex items-center justify-center gap-3 py-4">
+              ${askBefore
+                ? `<div class="w-16 h-16 rounded-2xl bg-sunny-100 border-2 border-dashed border-amber-500 flex items-center justify-center font-display font-bold text-2xl text-amber-600">?</div>
+                   <div class="w-16 h-16 rounded-2xl bg-mintplay-100 border-2 border-emerald-400 flex items-center justify-center font-display font-bold text-2xl text-slate-900">${base}</div>`
+                : `<div class="w-16 h-16 rounded-2xl bg-mintplay-100 border-2 border-emerald-400 flex items-center justify-center font-display font-bold text-2xl text-slate-900">${base}</div>
+                   <div class="w-16 h-16 rounded-2xl bg-sunny-100 border-2 border-dashed border-amber-500 flex items-center justify-center font-display font-bold text-2xl text-amber-600">?</div>`
+              }
+            </div>
+          `,
+          options: choices,
+          answer: String(ans),
+          explanation: askBefore
+            ? `Angka sebelum ${base} adalah <strong>${ans}</strong>.`
+            : `Angka sesudah ${base} adalah <strong>${ans}</strong>.`
+        };
+      }
+
+      // Count objects
+      const count = Math.floor(Math.random() * 7) + 3; // 3 to 9
+      const icon = pickRandom(["🍎", "⭐", "🐟", "🎈", "🧸"]);
+      const choices = shuffleArray([...new Set([count, count + 1, Math.max(1, count - 1), count + 2])]).slice(0, 4).map(String);
+
+      return {
+        day: resolvedDay,
+        topic: "Angka Hilang",
+        type: "choice",
+        prompt: "Hitung jumlah benda di bawah ini, lalu pilih angkanya!",
+        speechText: `Hitung jumlah benda di bawah ini, lalu pilih angkanya!`,
+        speechLang: "id-ID",
+        visualHtml: `
+          <div class="bg-amber-50/70 border-2 border-amber-200 rounded-3xl p-5 flex flex-wrap items-center justify-center gap-3 text-3xl sm:text-4xl">
+            ${Array.from({ length: count }).map(() => `<span class="animate-pop">${icon}</span>`).join("")}
+          </div>
+        `,
+        options: choices,
+        answer: String(count),
+        explanation: `Jumlah gambarnya ada <strong>${count}</strong>.`
+      };
+    }
+
+    function generateCeritaQuestion(dayNum) {
+      const ceritaDays = [3, 9, 15];
+      const pool = ceritaDays.includes(dayNum)
+        ? STORY_BANK.filter(item => item.day === dayNum)
+        : STORY_BANK;
+      const item = pickRandom(pool);
+      const ans = item.answer;
+      const choices = shuffleArray([...new Set([ans, ans + 1, Math.max(1, ans - 1), ans + 2])]).slice(0, 4).map(String);
+
+      return {
+        day: item.day,
+        topic: "Soal Cerita",
+        type: "choice",
+        prompt: "Baca ceritanya dan pilih jawaban yang tepat!",
+        speechText: item.text,
+        speechLang: "id-ID",
+        visualHtml: `
+          <div class="bg-sunny-50 border-2 border-sunny-300 rounded-3xl p-5 sm:p-6 text-center space-y-3">
+            <div class="text-4xl sm:text-5xl">${item.emoji}</div>
+            <p class="font-display font-semibold text-lg sm:text-xl text-slate-900 leading-relaxed">
+              "${item.text}"
+            </p>
+          </div>
+        `,
+        options: choices,
+        answer: String(ans),
+        explanation: `Jawaban tepatnya adalah <strong>${ans}</strong>. (${item.explain})`
+      };
+    }
+
+    function generateHurufQuestion(dayNum) {
+      const hurufDays = [4, 10, 16];
+      const pool = hurufDays.includes(dayNum)
+        ? LETTER_BANK.filter(item => item.day === dayNum)
+        : LETTER_BANK;
+      const item = pickRandom(pool);
+      const options = shuffleArray(item.choices);
+
+      return {
+        day: item.day,
+        topic: "Huruf Awal",
+        type: "choice",
+        prompt: `Ucapkan nama bendanya, lalu pilih huruf awal untuk melengkapi kata <strong>${item.word}</strong>!`,
+        speechText: `Ini gambar apa? Huruf awal untuk kata ${item.word} apa ya?`,
+        speechLang: "id-ID",
+        visualHtml: `
+          <div class="bg-berry-100/50 border-2 border-pink-200 rounded-3xl p-5 text-center space-y-2">
+            <div class="text-5xl sm:text-6xl mb-1">${item.emoji}</div>
+            <div class="font-display font-bold text-2xl sm:text-3xl tracking-widest text-slate-900">
+              <span class="inline-block px-3 py-0.5 rounded-xl bg-sunny-200 border-2 border-dashed border-amber-500 text-amber-900">?</span>${item.display.slice(1)}
+            </div>
+          </div>
+        `,
+        options,
+        answer: item.letter,
+        explanation: `Kata lengkapnya adalah <strong>${item.word}</strong>, diawali huruf <strong>${item.letter}</strong>.`
+      };
+    }
+
+    function generateWarnaPolaQuestion(dayNum) {
+      const wpDays = [5, 11, 17];
+      const pool = wpDays.includes(dayNum)
+        ? COLOR_PATTERN_BANK.filter(item => item.day === dayNum)
+        : COLOR_PATTERN_BANK;
+      const item = pickRandom(pool);
+
+      if (item.subType === "color-match") {
+        return {
+          day: item.day,
+          topic: "Warna & Pola",
+          type: "color",
+          prompt: item.prompt,
+          speechText: item.speechText,
+          speechLang: "id-ID",
+          visualHtml: `
+            <div class="bg-slate-50 border-2 border-slate-200 rounded-3xl p-5 text-center">
+              <span class="inline-block px-5 py-2 rounded-full bg-sunny-200 font-display font-bold text-xl text-slate-900">
+                🎨 ${item.targetLabel}
+              </span>
+            </div>
+          `,
+          colorOptions: shuffleArray(item.options),
+          answer: item.targetLabel,
+          explanation: `Warna yang tepat adalah <strong>${item.targetLabel}</strong>.`
+        };
+      }
+
+      if (item.subType === "pattern") {
+        return {
+          day: item.day,
+          topic: "Warna & Pola",
+          type: "choice",
+          prompt: item.prompt,
+          speechText: item.speechText,
+          speechLang: "id-ID",
+          visualHtml: `
+            <div class="bg-mintplay-100/60 border-2 border-emerald-200 rounded-3xl p-5 flex flex-wrap items-center justify-center gap-2.5 text-3xl sm:text-4xl">
+              ${item.sequence.map(sym => `<span class="px-2 py-1 rounded-xl bg-white shadow-xs">${sym}</span>`).join("")}
+              <span class="px-3 py-1 rounded-xl bg-sunny-200 border-2 border-dashed border-amber-500 font-display font-bold text-2xl text-amber-800">?</span>
+            </div>
+          `,
+          options: shuffleArray(item.choices),
+          answer: item.answer,
+          explanation: `Polanya berulang, jadi gambar selanjutnya adalah <strong>${item.answer}</strong>.`
+        };
+      }
+
+      // count-color
+      return {
+        day: item.day,
+        topic: "Warna & Pola",
+        type: "choice",
+        prompt: item.prompt,
+        speechText: item.speechText,
+        speechLang: "id-ID",
+        visualHtml: `
+          <div class="bg-sunny-50 border-2 border-sunny-300 rounded-3xl p-5 flex flex-wrap items-center justify-center gap-2 text-3xl sm:text-4xl">
+            ${item.visualEmojis.map(e => `<span>${e}</span>`).join("")}
+          </div>
+        `,
+        options: shuffleArray(item.choices),
+        answer: item.answer,
+        explanation: `Ada <strong>${item.answer}</strong> benda pada gambar tersebut.`
+      };
+    }
+
+    function generateEnglishQuestion(dayNum) {
+      const engDays = [6, 12, 18];
+      const pool = engDays.includes(dayNum)
+        ? ENGLISH_BANK.filter(item => item.day === dayNum)
+        : ENGLISH_BANK;
+      const item = pickRandom(pool);
+
+      return {
+        day: item.day,
+        topic: "English Words",
+        type: "choice",
+        prompt: `What is this in English? (Artinya dalam bahasa Indonesia: <strong>${item.idMeaning}</strong>)`,
+        speechText: item.word,
+        speechLang: "en-US",
+        visualHtml: `
+          <div class="bg-skyplay-50 border-2 border-skyplay-200 rounded-3xl p-5 text-center space-y-2">
+            <div class="text-5xl sm:text-6xl">${item.emoji}</div>
+            <p class="text-sm font-bold text-skyplay-600">Bahasa Indonesia: ${item.idMeaning}</p>
+          </div>
+        `,
+        options: shuffleArray(item.choices),
+        answer: item.word,
+        explanation: `Dalam bahasa Inggris, <strong>${item.idMeaning}</strong> adalah <strong>${item.word}</strong>.`
+      };
+    }
+
+    function generateNextQuestion() {
+      const topic = state.selectedTopic;
+      const dayFilter = state.selectedDay === "ALL" ? null : parseInt(state.selectedDay, 10);
+
+      let chosenTopic = topic;
+      if (topic === "ALL") {
+        if (dayFilter) {
+          const meta = DAYS_META.find(d => d.day === dayFilter);
+          chosenTopic = meta ? meta.topic : pickRandom(["Bentuk", "Angka Hilang", "Soal Cerita", "Huruf Awal", "Warna & Pola", "English Words"]);
+        } else {
+          chosenTopic = pickRandom(["Bentuk", "Angka Hilang", "Soal Cerita", "Huruf Awal", "Warna & Pola", "English Words"]);
+        }
+      }
+
+      switch (chosenTopic) {
+        case "Bentuk":
+          return generateBentukQuestion(dayFilter);
+        case "Angka Hilang":
+          return generateAngkaQuestion(dayFilter);
+        case "Soal Cerita":
+          return generateCeritaQuestion(dayFilter);
+        case "Huruf Awal":
+          return generateHurufQuestion(dayFilter);
+        case "Warna & Pola":
+          return generateWarnaPolaQuestion(dayFilter);
+        case "English Words":
+          return generateEnglishQuestion(dayFilter);
+        default:
+          return generateBentukQuestion(dayFilter);
+      }
+    }
+
+    // 7. RENDERING FUNCTIONS
+    function renderQuestion() {
+      const q = state.currentQuestion;
+      if (!q) return;
+
+      const meta = DAYS_META.find(d => d.day === q.day) || DAYS_META[0];
+      document.getElementById("q-day-badge").textContent = `Hari ke-${meta.day} • ${meta.date}`;
+      document.getElementById("q-topic-badge").textContent = q.topic;
+
+      const stage = document.getElementById("question-stage");
+      let optionsHtml = "";
+
+      if (q.type === "color") {
+        optionsHtml = `
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-5">
+            ${q.colorOptions.map(opt => {
+              const isSelected = state.userSelection === opt.label;
+              return `
+                <button
+                  type="button"
+                  data-option-val="${opt.label}"
+                  class="option-btn tactile-btn p-4 rounded-2xl border-3 flex flex-col items-center gap-2 cursor-pointer ${
+                    isSelected
+                      ? "border-slate-900 bg-sunny-100 scale-[1.02]"
+                      : "border-slate-200 bg-white hover:border-skyplay-400"
+                  }"
+                >
+                  <span class="w-12 h-12 rounded-full border-2 border-black/15 shadow-inner" style="background-color: ${opt.hex};"></span>
+                  <span class="font-display font-bold text-sm sm:text-base text-slate-800">${opt.label}</span>
+                </button>
+              `;
+            }).join("")}
+          </div>
+        `;
+      } else {
+        optionsHtml = `
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-5">
+            ${q.options.map(opt => {
+              const isSelected = state.userSelection === opt;
+              let stateClasses = "border-slate-200 bg-white hover:border-skyplay-400 hover:bg-skyplay-50/50 text-slate-800";
+              if (state.checked) {
+                if (opt === q.answer) {
+                  stateClasses = "border-emerald-500 bg-emerald-100 text-emerald-950 ring-2 ring-emerald-300";
+                } else if (isSelected && opt !== q.answer) {
+                  stateClasses = "border-rose-500 bg-rose-100 text-rose-950 animate-wobble";
+                }
+              } else if (isSelected) {
+                stateClasses = "border-skyplay-500 bg-skyplay-100 text-skyplay-950 ring-2 ring-skyplay-200";
+              }
+
+              return `
+                <button
+                  type="button"
+                  data-option-val="${opt}"
+                  class="option-btn tactile-btn w-full p-4 rounded-2xl border-2 font-display font-bold text-lg sm:text-xl text-left flex items-center justify-between cursor-pointer ${stateClasses}"
+                >
+                  <span>${opt}</span>
+                  <span class="text-xl">${isSelected ? "🔘" : "⚪"}</span>
+                </button>
+              `;
+            }).join("")}
+          </div>
+        `;
+      }
+
+      stage.innerHTML = `
+        <div class="animate-pop">
+          <h3 class="font-display font-bold text-xl sm:text-2xl text-slate-900 mb-4 leading-snug">
+            ${q.prompt}
+          </h3>
+          ${q.visualHtml}
+          ${optionsHtml}
+        </div>
+      `;
+
+      // Bind option click events
+      stage.querySelectorAll(".option-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          if (state.checked) return;
+          state.userSelection = btn.getAttribute("data-option-val");
+          renderQuestion();
+          if (q.topic === "English Words") {
+            speakText(state.userSelection, "en-US");
+          }
+        });
+      });
+
+      // Reset feedback box on new question
+      const feedbackBox = document.getElementById("feedback-box");
+      if (!state.checked) {
+        feedbackBox.classList.add("hidden");
+      }
+
+      updateGreeting();
+    }
+
+    function updateGreeting() {
+      const namePart = state.childName.trim() ? `${state.childName.trim()}, ` : "";
+      const el = document.getElementById("greeting-encouragement");
+      el.textContent = `${namePart}ayo jawab pertanyaan ini untuk dapat bintang!`;
+    }
+
+    function renderStarBoard() {
+      document.getElementById("star-count-badge").textContent = `${state.stars} Bintang`;
+      document.getElementById("stat-answered").textContent = state.answeredCount;
+      document.getElementById("stat-streak").textContent = `${state.streak} 🔥`;
+
+      const board = document.getElementById("sticker-board");
+      const totalSlots = 15;
+      const visibleStars = Math.min(state.stars, totalSlots);
+      let html = "";
+
+      for (let i = 0; i < totalSlots; i++) {
+        if (i < visibleStars) {
+          const stickerIcons = ["⭐", "🌟", "✨", "🏆", "🌈"];
+          const icon = stickerIcons[i % stickerIcons.length];
+          html += `
+            <div class="aspect-square rounded-xl bg-sunny-100 border border-amber-300 flex items-center justify-center text-2xl shadow-2xs animate-pop" title="Stiker Bintang #${i + 1}">
+              ${icon}
+            </div>
+          `;
+        } else {
+          html += `
+            <div class="aspect-square rounded-xl bg-slate-50 border border-dashed border-slate-200 flex items-center justify-center text-slate-300 text-sm font-bold">
+              ☆
+            </div>
+          `;
+        }
+      }
+      board.innerHTML = html;
+    }
+
+    function renderAnswerKeys() {
+      const container = document.getElementById("answer-key-list");
+      container.innerHTML = ANSWER_KEYS.map(item => `
+        <div class="p-4 rounded-2xl border border-slate-200 bg-slate-50/70">
+          <div class="flex items-center justify-between gap-2 mb-1.5">
+            <span class="font-display font-bold text-sm text-purple-900">Hari ke-${item.day} (${item.date})</span>
+            <span class="px-2.5 py-0.5 rounded-full bg-purple-100 text-purple-700 text-xs font-bold">${item.topic}</span>
+          </div>
+          <p class="text-xs sm:text-sm text-slate-700 font-medium leading-relaxed">${item.summary}</p>
+        </div>
+      `).join("");
+    }
+
+    // 8. CELEBRATION CONFETTI & TOAST
+    function launchConfetti() {
+      const colors = ["#FFD12E", "#0EA5E9", "#EC4899", "#10B981", "#A855F7", "#F97316"];
+      for (let i = 0; i < 28; i++) {
+        const piece = document.createElement("div");
+        piece.className = "confetti-piece";
+        const size = Math.floor(Math.random() * 10) + 8;
+        piece.style.width = `${size}px`;
+        piece.style.height = `${size}px`;
+        piece.style.left = `${Math.random() * 100}vw`;
+        piece.style.backgroundColor = colors[i % colors.length];
+        piece.style.animationDuration = `${(Math.random() * 1.4 + 1.4).toFixed(2)}s`;
+        piece.style.animationDelay = `${(Math.random() * 0.25).toFixed(2)}s`;
+        document.body.appendChild(piece);
+        setTimeout(() => piece.remove(), 3100);
+      }
+    }
+
+    let toastTimeout = null;
+    function showToast(msg) {
+      const banner = document.getElementById("toast-banner");
+      const textEl = document.getElementById("toast-text");
+      textEl.textContent = msg;
+      banner.classList.remove("hidden");
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add("hidden");
+      }, 2800);
+    }
+
+    // 9. ANSWER CHECKING & NEXT QUESTION FLOW
+    function handleCheckAnswer() {
+      const q = state.currentQuestion;
+      if (!q) return;
+
+      if (!state.userSelection) {
+        showToast("Pilih salah satu jawaban dulu ya!");
+        return;
+      }
+
+      if (state.checked) {
+        showToast("Pertanyaan ini sudah dicek. Klik 'Soal Berikutnya' ya!");
+        return;
+      }
+
+      state.checked = true;
+      state.answeredCount += 1;
+
+      const isCorrect = state.userSelection === q.answer;
+      const feedbackBox = document.getElementById("feedback-box");
+      const feedbackEmoji = document.getElementById("feedback-emoji");
+      const feedbackTitle = document.getElementById("feedback-title");
+      const feedbackDesc = document.getElementById("feedback-desc");
+
+      feedbackBox.classList.remove("hidden", "bg-emerald-50", "border-emerald-300", "text-emerald-950", "bg-rose-50", "border-rose-300", "text-rose-950");
+
+      const nameGreeting = state.childName.trim() ? `${state.childName.trim()}, ` : "";
+
+      if (isCorrect) {
+        state.stars += 1;
+        state.streak += 1;
+        feedbackBox.classList.add("bg-emerald-50", "border-emerald-300", "text-emerald-950");
+        feedbackEmoji.textContent = "🌟";
+        feedbackTitle.textContent = `Hore! ${nameGreeting}Jawabanmu Tepat! (+1 Bintang)`;
+        feedbackDesc.innerHTML = q.explanation;
+        launchConfetti();
+        speakText(`Hebat! Jawabanmu benar!`, "id-ID");
+      } else {
+        state.streak = 0;
+        feedbackBox.classList.add("bg-rose-50", "border-rose-300", "text-rose-950");
+        feedbackEmoji.textContent = "💪";
+        feedbackTitle.textContent = `Hampir tepat, ${nameGreeting}tetap semangat!`;
+        feedbackDesc.innerHTML = q.explanation;
+        speakText(`Hampir tepat, ayo coba lagi di soal berikutnya!`, "id-ID");
+      }
+
+      saveState();
+      renderStarBoard();
+      renderQuestion();
+    }
+
+    function goToNewQuestion() {
+      state.currentQuestion = generateNextQuestion();
+      state.userSelection = null;
+      state.checked = false;
+      renderQuestion();
+    }
+
+    // 10. INITIALIZATION & EVENT BINDINGS
+    function initDaySelect() {
+      const daySelect = document.getElementById("day-select");
+      DAYS_META.forEach(d => {
+        const opt = document.createElement("option");
+        opt.value = String(d.day);
+        opt.textContent = `Hari ke-${d.day} (${d.date}) — ${d.topic}`;
+        daySelect.appendChild(opt);
+      });
+    }
+
+    function syncTopicPills() {
+      document.querySelectorAll(".quick-topic-pill").forEach(pill => {
+        const val = pill.getAttribute("data-quick-topic");
+        if (val === state.selectedTopic) {
+          pill.className = "quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-skyplay-500 text-white shadow-sm cursor-pointer";
+        } else {
+          pill.className = "quick-topic-pill px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-display font-semibold bg-slate-100 hover:bg-skyplay-100 text-slate-700 cursor-pointer";
+        }
+      });
+    }
+
+    function updateAudioButton() {
+      const icon = document.getElementById("audio-icon");
+      const label = document.getElementById("audio-label");
+      if (state.audioEnabled) {
+        icon.textContent = "🔊";
+        label.textContent = "Suara Aktif";
+      } else {
+        icon.textContent = "🔇";
+        label.textContent = "Suara Mati";
+      }
+    }
+
+    function bindEvents() {
+      // Child Name Input
+      const nameInput = document.getElementById("child-name-input");
+      nameInput.value = state.childName;
+      nameInput.addEventListener("input", (e) => {
+        state.childName = e.target.value;
+        saveState();
+        updateGreeting();
+      });
+
+      // Audio Toggle
+      document.getElementById("btn-audio-toggle").addEventListener("click", () => {
+        state.audioEnabled = !state.audioEnabled;
+        saveState();
+        updateAudioButton();
+        showToast(state.audioEnabled ? "Suara bacaan diaktifkan 🔊" : "Suara bacaan dimatikan 🔇");
+      });
+
+      // Read Aloud Current Question
+      document.getElementById("btn-read-aloud").addEventListener("click", () => {
+        const q = state.currentQuestion;
+        if (!q) return;
+        if (!state.audioEnabled) {
+          state.audioEnabled = true;
+          updateAudioButton();
+          saveState();
+        }
+        speakText(q.speechText || q.prompt.replace(/<[^>]+>/g, ""), q.speechLang || "id-ID");
+      });
+
+      // Topic Select
+      const topicSelect = document.getElementById("topic-select");
+      topicSelect.addEventListener("change", (e) => {
+        state.selectedTopic = e.target.value;
+        syncTopicPills();
+        goToNewQuestion();
+      });
+
+      // Quick Topic Pills
+      document.querySelectorAll(".quick-topic-pill").forEach(pill => {
+        pill.addEventListener("click", () => {
+          const val = pill.getAttribute("data-quick-topic");
+          state.selectedTopic = val;
+          topicSelect.value = val;
+          syncTopicPills();
+          goToNewQuestion();
+        });
+      });
+
+      // Day Select
+      document.getElementById("day-select").addEventListener("change", (e) => {
+        state.selectedDay = e.target.value;
+        goToNewQuestion();
+      });
+
+      // Mode Acak Seru Button
+      document.getElementById("btn-random-question").addEventListener("click", () => {
+        goToNewQuestion();
+        showToast("Pertanyaan acak baru siap dimainkan! 🎲");
+      });
+
+      // Check & Next Buttons
+      document.getElementById("btn-check-answer").addEventListener("click", handleCheckAnswer);
+      document.getElementById("btn-next-question").addEventListener("click", goToNewQuestion);
+
+      // Reset Stars
+      document.getElementById("btn-reset-stars").addEventListener("click", () => {
+        state.stars = 0;
+        state.answeredCount = 0;
+        state.streak = 0;
+        saveState();
+        renderStarBoard();
+        showToast("Stiker bintang sudah direset ke 0 ⭐");
+      });
+
+      // Parent Modal Gate & Answer Key
+      const modal = document.getElementById("parent-modal");
+      const gate = document.getElementById("parent-gate");
+      const content = document.getElementById("parent-content");
+      const gateInput = document.getElementById("parent-gate-input");
+      const gateError = document.getElementById("parent-gate-error");
+
+      document.getElementById("btn-parent-open").addEventListener("click", () => {
+        gate.classList.remove("hidden");
+        content.classList.add("hidden");
+        gateInput.value = "";
+        gateError.classList.add("hidden");
+        modal.classList.remove("hidden");
+      });
+
+      document.getElementById("btn-parent-close").addEventListener("click", () => {
+        modal.classList.add("hidden");
+      });
+
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.add("hidden");
+      });
+
+      document.getElementById("btn-parent-unlock").addEventListener("click", () => {
+        if (parseInt(gateInput.value, 10) === 12) {
+          gate.classList.add("hidden");
+          content.classList.remove("hidden");
+          gateError.classList.add("hidden");
+        } else {
+          gateError.classList.remove("hidden");
+        }
+      });
+    }
+
+    // Boot application
+    document.addEventListener("DOMContentLoaded", () => {
+      loadState();
+      initDaySelect();
+      renderAnswerKeys();
+      updateAudioButton();
+      renderStarBoard();
+      bindEvents();
+      goToNewQuestion();
+    });
+  </script>
+</body>
+</html>
